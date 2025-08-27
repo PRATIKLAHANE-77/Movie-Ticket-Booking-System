@@ -8,7 +8,7 @@ import org.hibernate.annotations.ManyToAny;
 
 import java.util.Date;
 import java.util.List;
-@Entity
+@Entity(name = "movie_show")
 @Getter
 @Setter
 public class Show extends BaseModel{
@@ -23,6 +23,6 @@ public class Show extends BaseModel{
     private Language language;
     @OneToMany
     private List<ShowSeat> showSeat;
-    @ManyToMany
+    @OneToMany
     private List<ShowSeatType> showSeatType;
 }

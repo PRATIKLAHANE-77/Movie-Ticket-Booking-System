@@ -10,8 +10,8 @@ import lombok.Setter;
 @Setter
 public class Seat extends BaseModel{
     private String name;
-    private int rowNo;
-    private int colNo;
+    private int seatRow;
+    private int seatColumn;
     @ManyToOne
     private SeatType seatType; // created SeatType class coz SeatType name may vary from theater to theater.
 }

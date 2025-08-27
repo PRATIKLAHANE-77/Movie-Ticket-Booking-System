@@ -1,12 +1,11 @@
 package org.example.moviebookingsystem.Model;
 
-import jakarta.persistence.ElementCollection;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Enumerated;
 import lombok.Getter;
 import lombok.Setter;
 import org.example.moviebookingsystem.Enums.PaymentMode;
-import org.example.moviebookingsystem.Enums.Status;
+import org.example.moviebookingsystem.Enums.SeatStatus;
 
 import java.util.Date;
 @Entity
@@ -19,5 +18,6 @@ public class Payment extends BaseModel{
     private PaymentMode mode;
     private long amount;
     @Enumerated
-    private Status status;
+    private SeatStatus seatStatus;
+//    pls check this
 }
