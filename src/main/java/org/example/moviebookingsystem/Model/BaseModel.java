@@ -1,5 +1,7 @@
 package org.example.moviebookingsystem.Model;
 
+import jakarta.persistence.Id;
+import jakarta.persistence.MappedSuperclass;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
@@ -9,7 +11,9 @@ import java.util.Date;
 @Getter
 @Setter
 @NoArgsConstructor
+@MappedSuperclass
 public class BaseModel {
+    @Id
     private long id;
     private Date createdAt;
     private Date updatedAt;
