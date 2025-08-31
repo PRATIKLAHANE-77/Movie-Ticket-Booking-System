@@ -1,6 +1,6 @@
 package org.example.moviebookingsystem.Enums;
 
-public enum Status {
+public enum SeatStatus {
     AVAILABLE,
     BOOKED,
     RESERVED

@@ -1,8 +1,16 @@
 package org.example.moviebookingsystem.Model;
 
-import java.util.List;
+import jakarta.persistence.Entity;
+import jakarta.persistence.OneToMany;
+import lombok.Getter;
+import lombok.Setter;
 
+import java.util.List;
+@Getter
+@Setter
+@Entity
 public class Region extends BaseModel{
     private String name;
+    @OneToMany
     List<Theater> theaterList;
 }
